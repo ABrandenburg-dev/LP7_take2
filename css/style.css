@@ -19,17 +19,18 @@ p {
   font-size: 1rem; 
   line-height: 1.6;
  }
-*:hover, *:focus-visible {
-  outline: 3px solid #6B4423;
-  outline-offset: 2px;
-}
 
 /* ===== Section Specifics ===== */
 
 /* ===== SKIP NAVIGATION ===== */
-a:hover, a:focus-visible {
+a {
    color: #7A3B10;
  }
+a:hover, a:focus-visible {
+   color: #6B4423;
+   text-decoration: underline;
+ }
+
 
 /* ===== HEADER ===== */
 
