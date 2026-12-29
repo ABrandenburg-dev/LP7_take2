@@ -29,21 +29,17 @@ a {
 
 /* ===== HEADER ===== */
 
-p {
+.site-name {
    color: #3A2418;
    font-size: 1rem;
    line-height: 1.6;
    font-weight: bold;
  }
-ul.nav {
+.nav {
    color: #7A3B10;
-   list-style-type: none;
-   display: flex;
-   flex-wrap: wrap;
-   gap: 1rem;
-   justify-content: space-evenly;
+     
  }
-main.container {
+.container {
     max-width: 1200px;
     margin: 0 auto;
     padding: 0 1rem;
@@ -72,7 +68,7 @@ ul{
  }
 
 /* ===== REGISTRATION FORM ===== */
-section.register{
+.register{
   background-color: #F3E5D0;
 }
 form{ 
