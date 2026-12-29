@@ -1,0 +1,81 @@
+/* ===== BOX SIZING RESET ===== */
+* { box-sizing: border-box; }
+
+/* ===== GLOBAL STYLES ===== */
+ body {
+   background-color: #FFF8E7;
+ }
+h2{
+  color: #6B4423; 
+  font-size: 1.8rem;
+ }
+ h3{
+  color: #6B4423; 
+  font-size: 1.3rem;
+  font-style: italic;
+ }
+p{
+  color: #3A2418; 
+  font-size: 1rem; 
+  line-height: 1.6;
+ }
+
+/* ===== Section Specifics ===== */
+
+/* ===== SKIP NAVIGATION ===== */
+a {
+   color: #7A3B10;
+ }
+
+/* ===== HEADER ===== */
+
+p {
+   color: #3A2418;
+   font-size: 1rem;
+   line-height: 1.6;
+   font-weight: bold;
+ }
+ul.nav {
+   color: #7A3B10;
+   list-style-type: none;
+   display: flex;
+   flex-wrap: wrap;
+   gap: 1rem;
+   justify-content: space-evenly;
+ }
+main.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+ }
+/* ===== HERO ===== */
+.hero{
+   background-color: #6B4423;
+ }
+h1 {
+   color: #FFFFFF;
+   font-size: 2.5rem;
+   text-align: center;
+ }
+p.hero {
+   color: #FFFFFF;
+   font-size: 1.125rem; 
+   line-height: 1.6; 
+   text-align: center;
+ }
+
+ /* ===== ABOUT SECTION ===== */
+ 
+ul{
+  color: black
+ }
+
+/* ===== REGISTRATION FORM ===== */
+section.register{
+  background-color: #F3E5D0;
+}
+form{ 
+  border: 2px solid #6B4423; 
+  border-radius: 8px; 
+  padding: 1.5rem;
+}
