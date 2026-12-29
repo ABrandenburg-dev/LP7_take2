@@ -19,6 +19,11 @@ p {
   font-size: 1rem; 
   line-height: 1.6;
  }
+*:hover, *:focus-visible {
+  outline: 3px;
+  outline-offset: 2px;
+}
+
 
 /* ===== Section Specifics ===== */
 
