@@ -32,7 +32,7 @@ a {
    color: #7A3B10;
  }
 a:hover, a:focus-visible {
-   color: #6B4423;
+   outline: 2px solid #3A2418;
    text-decoration: underline;
  }
 
@@ -85,4 +85,4 @@ form {
   border: 2px solid #6B4423; 
   border-radius: 8px; 
   padding: 1.5rem;
-}
+  }
